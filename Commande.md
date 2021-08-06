@@ -1,1 +1,1 @@
-![:)]([URL=https://www.casimages.com/i/210806040702140521.png.html][IMG]https://nsa40.casimages.com/img/2021/08/06/210806040702140521.png[/IMG][/URL])
+![](https://www.casimages.com/i/210806040702140521.png.html)
